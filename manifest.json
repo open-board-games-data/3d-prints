@@ -1,15 +1,15 @@
 {
-    "generated_at": "2026-12-10T03:00:04+00:00",
+    "generated_at": "2026-12-11T03:00:03+00:00",
     "schema_version": 1,
     "files": {
         "games.jsonl": 4220,
         "game_relationships.jsonl": 785,
-        "prints.jsonl": 67073,
+        "prints.jsonl": 67110,
         "print_variants.jsonl": 19476,
         "print_variant_plates.jsonl": 57403,
         "sources.jsonl": 9,
         "categories.jsonl": 12,
-        "print_category.jsonl": 65019,
-        "game_print.jsonl": 41905
+        "print_category.jsonl": 65073,
+        "game_print.jsonl": 41914
     }
 }
