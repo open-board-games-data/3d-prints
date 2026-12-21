@@ -8465,6 +8465,7 @@
 {"game_id":147,"print_id":64086,"match_confidence":100}
 {"game_id":147,"print_id":64987,"match_confidence":100}
 {"game_id":147,"print_id":67642,"match_confidence":100}
+{"game_id":147,"print_id":68571,"match_confidence":75}
 {"game_id":148,"print_id":4364,"match_confidence":100}
 {"game_id":148,"print_id":4365,"match_confidence":100}
 {"game_id":148,"print_id":4366,"match_confidence":100}
@@ -9530,6 +9531,8 @@
 {"game_id":169,"print_id":66744,"match_confidence":100}
 {"game_id":169,"print_id":66745,"match_confidence":100}
 {"game_id":169,"print_id":67912,"match_confidence":100}
+{"game_id":169,"print_id":68581,"match_confidence":100}
+{"game_id":169,"print_id":68582,"match_confidence":75}
 {"game_id":170,"print_id":4715,"match_confidence":100}
 {"game_id":170,"print_id":4716,"match_confidence":100}
 {"game_id":170,"print_id":25234,"match_confidence":100}
@@ -10146,6 +10149,7 @@
 {"game_id":185,"print_id":51222,"match_confidence":100}
 {"game_id":185,"print_id":51223,"match_confidence":100}
 {"game_id":185,"print_id":56669,"match_confidence":100}
+{"game_id":185,"print_id":68583,"match_confidence":100}
 {"game_id":186,"print_id":5197,"match_confidence":100}
 {"game_id":186,"print_id":5198,"match_confidence":100}
 {"game_id":186,"print_id":5199,"match_confidence":100}
@@ -10214,6 +10218,7 @@
 {"game_id":188,"print_id":49118,"match_confidence":100}
 {"game_id":188,"print_id":59241,"match_confidence":100}
 {"game_id":188,"print_id":59242,"match_confidence":100}
+{"game_id":188,"print_id":68586,"match_confidence":100}
 {"game_id":189,"print_id":5223,"match_confidence":100}
 {"game_id":189,"print_id":5224,"match_confidence":100}
 {"game_id":189,"print_id":5225,"match_confidence":100}
@@ -11449,6 +11454,7 @@
 {"game_id":228,"print_id":64245,"match_confidence":100}
 {"game_id":228,"print_id":67082,"match_confidence":100}
 {"game_id":228,"print_id":67671,"match_confidence":100}
+{"game_id":228,"print_id":68606,"match_confidence":100}
 {"game_id":229,"print_id":5293,"match_confidence":100}
 {"game_id":229,"print_id":5295,"match_confidence":100}
 {"game_id":229,"print_id":5744,"match_confidence":100}
@@ -19035,6 +19041,10 @@
 {"game_id":509,"print_id":67300,"match_confidence":100}
 {"game_id":509,"print_id":67665,"match_confidence":100}
 {"game_id":509,"print_id":67666,"match_confidence":100}
+{"game_id":509,"print_id":68591,"match_confidence":100}
+{"game_id":509,"print_id":68592,"match_confidence":100}
+{"game_id":509,"print_id":68593,"match_confidence":100}
+{"game_id":509,"print_id":68594,"match_confidence":100}
 {"game_id":510,"print_id":8991,"match_confidence":100}
 {"game_id":510,"print_id":8992,"match_confidence":100}
 {"game_id":510,"print_id":32836,"match_confidence":50}
@@ -19376,6 +19386,7 @@
 {"game_id":536,"print_id":32893,"match_confidence":75}
 {"game_id":536,"print_id":46209,"match_confidence":50}
 {"game_id":536,"print_id":63823,"match_confidence":75}
+{"game_id":536,"print_id":68607,"match_confidence":75}
 {"game_id":537,"print_id":9136,"match_confidence":100}
 {"game_id":537,"print_id":32896,"match_confidence":100}
 {"game_id":537,"print_id":32897,"match_confidence":100}
@@ -19466,6 +19477,7 @@
 {"game_id":545,"print_id":47939,"match_confidence":100}
 {"game_id":545,"print_id":65073,"match_confidence":100}
 {"game_id":545,"print_id":67320,"match_confidence":100}
+{"game_id":545,"print_id":68611,"match_confidence":100}
 {"game_id":546,"print_id":9169,"match_confidence":100}
 {"game_id":546,"print_id":9170,"match_confidence":100}
 {"game_id":546,"print_id":24941,"match_confidence":100}
@@ -19624,6 +19636,7 @@
 {"game_id":564,"print_id":46310,"match_confidence":100}
 {"game_id":564,"print_id":46311,"match_confidence":100}
 {"game_id":564,"print_id":52539,"match_confidence":100}
+{"game_id":564,"print_id":68620,"match_confidence":75}
 {"game_id":565,"print_id":9225,"match_confidence":100}
 {"game_id":565,"print_id":9226,"match_confidence":100}
 {"game_id":565,"print_id":9227,"match_confidence":100}
@@ -19704,6 +19717,7 @@
 {"game_id":568,"print_id":46325,"match_confidence":100}
 {"game_id":568,"print_id":46326,"match_confidence":100}
 {"game_id":568,"print_id":67207,"match_confidence":100}
+{"game_id":568,"print_id":68622,"match_confidence":50}
 {"game_id":569,"print_id":9255,"match_confidence":100}
 {"game_id":569,"print_id":9256,"match_confidence":100}
 {"game_id":569,"print_id":9257,"match_confidence":100}
@@ -30776,6 +30790,7 @@
 {"game_id":1434,"print_id":14275,"match_confidence":100}
 {"game_id":1434,"print_id":54247,"match_confidence":100}
 {"game_id":1434,"print_id":61320,"match_confidence":100}
+{"game_id":1434,"print_id":68570,"match_confidence":100}
 {"game_id":1435,"print_id":60513,"match_confidence":100}
 {"game_id":1436,"print_id":23967,"match_confidence":100}
 {"game_id":1437,"print_id":14276,"match_confidence":100}
@@ -32209,6 +32224,9 @@
 {"game_id":1659,"print_id":55198,"match_confidence":100}
 {"game_id":1659,"print_id":55199,"match_confidence":75}
 {"game_id":1659,"print_id":63793,"match_confidence":100}
+{"game_id":1659,"print_id":68588,"match_confidence":75}
+{"game_id":1659,"print_id":68589,"match_confidence":100}
+{"game_id":1659,"print_id":68590,"match_confidence":75}
 {"game_id":1661,"print_id":14886,"match_confidence":75}
 {"game_id":1661,"print_id":23724,"match_confidence":100}
 {"game_id":1661,"print_id":55202,"match_confidence":50}
