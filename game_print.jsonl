@@ -12333,6 +12333,7 @@
 {"game_id":240,"print_id":66013,"match_confidence":100}
 {"game_id":240,"print_id":66805,"match_confidence":75}
 {"game_id":240,"print_id":67306,"match_confidence":100}
+{"game_id":240,"print_id":68838,"match_confidence":100}
 {"game_id":241,"print_id":6223,"match_confidence":100}
 {"game_id":241,"print_id":48598,"match_confidence":100}
 {"game_id":242,"print_id":3521,"match_confidence":100}
@@ -12778,6 +12779,7 @@
 {"game_id":257,"print_id":52560,"match_confidence":100}
 {"game_id":257,"print_id":64343,"match_confidence":75}
 {"game_id":257,"print_id":67481,"match_confidence":75}
+{"game_id":257,"print_id":68842,"match_confidence":75}
 {"game_id":258,"print_id":3732,"match_confidence":100}
 {"game_id":258,"print_id":3735,"match_confidence":100}
 {"game_id":258,"print_id":3745,"match_confidence":100}
@@ -12838,6 +12840,7 @@
 {"game_id":261,"print_id":29776,"match_confidence":100}
 {"game_id":261,"print_id":29777,"match_confidence":100}
 {"game_id":261,"print_id":50108,"match_confidence":100}
+{"game_id":261,"print_id":68844,"match_confidence":100}
 {"game_id":262,"print_id":3889,"match_confidence":100}
 {"game_id":262,"print_id":5120,"match_confidence":100}
 {"game_id":262,"print_id":5121,"match_confidence":100}
@@ -27634,6 +27637,7 @@
 {"game_id":1080,"print_id":64418,"match_confidence":100}
 {"game_id":1080,"print_id":68135,"match_confidence":100}
 {"game_id":1080,"print_id":68136,"match_confidence":100}
+{"game_id":1080,"print_id":68845,"match_confidence":100}
 {"game_id":1081,"print_id":12665,"match_confidence":100}
 {"game_id":1081,"print_id":12666,"match_confidence":100}
 {"game_id":1081,"print_id":12667,"match_confidence":100}
@@ -33452,6 +33456,7 @@
 {"game_id":1963,"print_id":62402,"match_confidence":100}
 {"game_id":1963,"print_id":63402,"match_confidence":100}
 {"game_id":1963,"print_id":63849,"match_confidence":100}
+{"game_id":1963,"print_id":68853,"match_confidence":100}
 {"game_id":1964,"print_id":24384,"match_confidence":100}
 {"game_id":1965,"print_id":59471,"match_confidence":100}
 {"game_id":1966,"print_id":55872,"match_confidence":100}
@@ -33471,6 +33476,7 @@
 {"game_id":1973,"print_id":55902,"match_confidence":75}
 {"game_id":1973,"print_id":61103,"match_confidence":100}
 {"game_id":1973,"print_id":61104,"match_confidence":100}
+{"game_id":1973,"print_id":68869,"match_confidence":50}
 {"game_id":1974,"print_id":16131,"match_confidence":100}
 {"game_id":1974,"print_id":16132,"match_confidence":100}
 {"game_id":1974,"print_id":55951,"match_confidence":75}
